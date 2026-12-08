@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="微信群活码占位图：待本人替换为真实群码">
+  <rect width="320" height="320" fill="#ffffff"/>
+  <rect x="16" y="16" width="288" height="288" rx="16" fill="#f5f7f3" stroke="#9aa69d" stroke-width="2" stroke-dasharray="8 6"/>
+  <g fill="#c3ccc5">
+    <rect x="48" y="48" width="48" height="48" rx="6"/>
+    <rect x="58" y="58" width="28" height="28" fill="#ffffff"/>
+    <rect x="65" y="65" width="14" height="14" fill="#c3ccc5"/>
+    <rect x="224" y="48" width="48" height="48" rx="6"/>
+    <rect x="234" y="58" width="28" height="28" fill="#ffffff"/>
+    <rect x="241" y="65" width="14" height="14" fill="#c3ccc5"/>
+    <rect x="48" y="224" width="48" height="48" rx="6"/>
+    <rect x="58" y="234" width="28" height="28" fill="#ffffff"/>
+    <rect x="65" y="241" width="14" height="14" fill="#c3ccc5"/>
+  </g>
+  <text x="160" y="170" text-anchor="middle" font-size="18" fill="#5b655e">群码占位图</text>
+  <text x="160" y="200" text-anchor="middle" font-size="13" fill="#9aa69d">待本人替换为真实群码</text>
+</svg>
