@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>志五的赚钱搭子 · 羊毛整理 · 技术笔记 · 进群交流 · 店铺下单</title>
+  <meta name="description" content="个人落地页：整理免费额度与实用羊毛（附官方来源与核验日期）、技术博客笔记、微信群入口与店铺下单跳转。信息以官方页面为准，不承诺收益。">
+  <meta name="theme-color" content="#1f8a5b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="志五的赚钱搭子 · 羊毛整理 · 技术笔记 · 进群交流 · 店铺下单">
+  <meta property="og:description" content="免费额度与实用羊毛、技术笔记、微信群入口、直达店铺下单；信息以官方页面为准，不承诺收益。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" id="site-brand" href="index.html">志五<span>·</span>赚钱搭子</a>
+      <nav class="main-nav" aria-label="站内导航">
+        <a href="#deals">羊毛</a>
+        <a href="#posts">博客</a>
+        <a href="join.html">加群</a>
+        <a href="#shop">下单</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">志五的赚钱搭子</h1>
+        <p class="lead" id="hero-lead">免费额度与实用羊毛 · 技术笔记 · 进群交流 · 直达店铺下单</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#deals">看看羊毛</a>
+          <a class="btn btn-ghost" href="#shop">进店下单</a>
+          <a class="btn btn-ghost" href="join.html">加微信群</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="deals" aria-labelledby="deals-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="deals-title">免费额度与实用羊毛</h2>
+          <span class="hint">每条附官方来源与核验日期；信息以官方页面为准，不承诺收益</span>
+        </div>
+        <div class="filter-row" role="group" aria-label="按状态筛选羊毛条目">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="example" aria-pressed="false">示例</button>
+          <button type="button" data-filter="active" aria-pressed="false">有效</button>
+          <button type="button" data-filter="expired" aria-pressed="false">已失效</button>
+        </div>
+        <div class="card-grid deals-grid" id="deals-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="posts" aria-labelledby="posts-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="posts-title">技术笔记</h2>
+          <span class="hint">前端、工具与个人项目记录；示例文章仅演示排版</span>
+        </div>
+        <div class="card-grid" id="posts-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="join" aria-labelledby="join-title">
+      <div class="container">
+        <div class="join-card">
+          <h2 id="join-title" style="margin:0;font-size:21px;">想一起交流？进微信群</h2>
+          <p class="summary" style="margin:0;color:var(--text-muted);font-size:14.5px;">
+            群码固定放在站内 /join 页面；页面计数为本地近似值，不代表真实群人数。群码到期前 7 天页面会提醒更换。
+          </p>
+          <a class="btn btn-ghost" href="join.html">打开群活码页面</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="shop" aria-labelledby="shop-title">
+      <div class="container">
+        <div class="shop-panel">
+          <h2 id="shop-title" style="margin:0;font-size:21px;">需要的商品，直达店铺下单</h2>
+          <p class="shop-current" id="shop-current"></p>
+          <a class="btn btn-primary" id="shop-link" target="_blank" rel="noopener noreferrer">进店下单</a>
+          <p class="shop-switch-note">
+            主备切换：打开 js/config.js，把 shop.active 在 "primary"（主店）与 "backup"（备用店）之间改一个词即可；两条链接按原文使用，不改动参数。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footer-note"></p>
+      <p>© <span id="footer-year"></span> 本站为个人静态落地页；不含代充、密钥转售、接口中转、批量注册、金币换算力、抽奖返现或分销内容。</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/deals-data.js"></script>
+  <script src="js/posts-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
