@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>志五的赚钱搭子 · 羊毛整理 · 技术笔记 · 进群交流 · 店铺下单</title>
-  <meta name="description" content="个人落地页：整理免费额度与实用羊毛（附官方来源与核验日期）、技术博客笔记、微信群入口与店铺下单跳转。信息以官方页面为准，不承诺收益。">
+  <title>AI 工具导航站 · 模型接入 · 桌面工具 · 课程资料</title>
+  <meta name="description" content="个人 AI 工具导流落地页：AI 模型接入、桌面工具、课程资料，购买跳转本人店铺；信息以官方页面为准，不承诺收益。">
   <meta name="theme-color" content="#1f8a5b">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="志五的赚钱搭子 · 羊毛整理 · 技术笔记 · 进群交流 · 店铺下单">
-  <meta property="og:description" content="免费额度与实用羊毛、技术笔记、微信群入口、直达店铺下单；信息以官方页面为准，不承诺收益。">
+  <meta property="og:title" content="AI 工具导航站 · 模型接入 · 桌面工具 · 课程资料">
+  <meta property="og:description" content="AI 模型接入、桌面工具、课程资料，购买跳转本人店铺；信息以官方页面为准，不承诺收益。">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,67 +16,98 @@
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" id="site-brand" href="index.html">志五<span>·</span>赚钱搭子</a>
+      <a class="brand" id="site-brand" href="index.html">AI 工具导航<span>·</span>站</a>
       <nav class="main-nav" aria-label="站内导航">
-        <a href="#deals">羊毛</a>
-        <a href="#posts">博客</a>
-        <a href="join.html">加群</a>
+        <a href="#api">中转站</a>
+        <a href="#tools">桌面工具</a>
+        <a href="#courses">课程</a>
+        <a href="#guide">教程</a>
+        <a href="#join">加群</a>
         <a href="#shop">下单</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
+    <!-- ===== 首屏 ===== -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="container">
-        <h1 id="hero-title">志五的赚钱搭子</h1>
-        <p class="lead" id="hero-lead">免费额度与实用羊毛 · 技术笔记 · 进群交流 · 直达店铺下单</p>
+        <h1 id="hero-title">AI 工具导航站</h1>
+        <p class="lead" id="hero-lead">AI 模型接入 · 桌面工具 · 课程资料 · 进群交流</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#deals">看看羊毛</a>
+          <a class="btn btn-primary" href="#api">看中转站</a>
           <a class="btn btn-ghost" href="#shop">进店下单</a>
-          <a class="btn btn-ghost" href="join.html">加微信群</a>
+          <button type="button" class="btn btn-ghost" id="hero-join-btn">加微信群</button>
         </div>
       </div>
     </section>
 
-    <section class="section" id="deals" aria-labelledby="deals-title">
+    <!-- ===== AI 中转站 ===== -->
+    <section class="section" id="api" aria-labelledby="api-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="deals-title">免费额度与实用羊毛</h2>
-          <span class="hint">每条附官方来源与核验日期；信息以官方页面为准，不承诺收益</span>
+          <h2 id="api-title">AI 中转站</h2>
+          <span class="hint">只走官方授权或正规云市场接入；不做账号池、逆向代充、密钥转售</span>
         </div>
-        <div class="filter-row" role="group" aria-label="按状态筛选羊毛条目">
-          <button type="button" data-filter="all" aria-pressed="true">全部</button>
-          <button type="button" data-filter="example" aria-pressed="false">示例</button>
-          <button type="button" data-filter="active" aria-pressed="false">有效</button>
-          <button type="button" data-filter="expired" aria-pressed="false">已失效</button>
-        </div>
-        <div class="card-grid deals-grid" id="deals-list"></div>
+        <div class="card-grid" id="api-list"></div>
       </div>
     </section>
 
-    <section class="section" id="posts" aria-labelledby="posts-title">
+    <!-- ===== 桌面工具 ===== -->
+    <section class="section" id="tools" aria-labelledby="tools-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="posts-title">技术笔记</h2>
-          <span class="hint">前端、工具与个人项目记录；示例文章仅演示排版</span>
+          <h2 id="tools-title">桌面工具</h2>
+          <span class="hint">正规授权软件，购买跳转本人店铺</span>
         </div>
-        <div class="card-grid" id="posts-list"></div>
+        <div class="card-grid" id="tools-list"></div>
       </div>
     </section>
 
+    <!-- ===== 课程资料 ===== -->
+    <section class="section" id="courses" aria-labelledby="courses-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="courses-title">课程资料</h2>
+          <span class="hint">课程与资料包，购买跳转本人店铺</span>
+        </div>
+        <div class="card-grid" id="courses-list"></div>
+      </div>
+    </section>
+
+    <!-- ===== 教程 ===== -->
+    <section class="section" id="guide" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="guide-title">新手教程 · 老手接入</h2>
+          <span class="hint">教程只讲官方开放接口的正规用法</span>
+        </div>
+        <div class="card-grid" id="guide-list"></div>
+      </div>
+    </section>
+
+    <!-- ===== 加群入口（页内展开，单文件部署可用） ===== -->
     <section class="section" id="join" aria-labelledby="join-title">
       <div class="container">
         <div class="join-card">
           <h2 id="join-title" style="margin:0;font-size:21px;">想一起交流？进微信群</h2>
           <p class="summary" style="margin:0;color:var(--text-muted);font-size:14.5px;">
-            群码固定放在站内 /join 页面；页面计数为本地近似值，不代表真实群人数。群码到期前 7 天页面会提醒更换。
+            点击下方按钮展开群码；群码到期前 7 天页面会提醒更换。
           </p>
-          <a class="btn btn-ghost" href="join.html">打开群活码页面</a>
+          <button type="button" class="btn btn-primary" id="join-toggle" aria-expanded="false" aria-controls="join-panel">展开群码</button>
+          <div id="join-panel" class="join-panel" hidden>
+            <div class="qr-box">
+              <img id="qr-image" src="assets/group-qr-placeholder.svg" alt="微信群活码（占位图，待本人替换为真实群码图片）">
+              <p class="qr-caption">群码图：替换 assets/group-qr-placeholder.svg 为真实群码，文件名保持不变。</p>
+              <div id="qr-alert" class="alert alert-info" role="status"></div>
+              <p class="qr-caption" id="manual-note"></p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- ===== 店铺下单 ===== -->
     <section class="section" id="shop" aria-labelledby="shop-title">
       <div class="container">
         <div class="shop-panel">
@@ -99,8 +130,8 @@
   </footer>
 
   <script src="js/config.js"></script>
-  <script src="js/deals-data.js"></script>
-  <script src="js/posts-data.js"></script>
+  <script src="js/products-data.js"></script>
+  <script src="js/guide-data.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
